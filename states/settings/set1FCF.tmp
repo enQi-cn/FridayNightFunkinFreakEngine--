@@ -1,0 +1,28 @@
+[gd_scene load_steps=4 format=3 uid="uid://muf5nvikww40"]
+
+[ext_resource type="Script" path="res://states/settings/settings.gd" id="1_ig2n2"]
+[ext_resource type="PackedScene" uid="uid://rqwaywkftyrh" path="res://modules/funkinMenu/settings.tscn" id="2_i5qea"]
+[ext_resource type="FontFile" uid="uid://bd7dyiqqxaynb" path="res://assets/font/FNF.fnt" id="3_uiaas"]
+
+[node name="Settings" type="Node2D"]
+script = ExtResource("1_ig2n2")
+
+[node name="Settings" parent="." instance=ExtResource("2_i5qea")]
+
+[node name="KeyBind" type="Label" parent="."]
+visible = false
+offset_left = 56.0
+offset_top = 584.0
+offset_right = 657.0
+offset_bottom = 666.0
+theme_override_fonts/font = ExtResource("3_uiaas")
+text = "please tap the key (1 second later)"
+
+[node name="Delay" type="Label" parent="."]
+visible = false
+offset_left = 56.0
+offset_top = 584.0
+offset_right = 96.0
+offset_bottom = 607.0
+theme_override_fonts/font = ExtResource("3_uiaas")
+text = "press A or D to control the delay"

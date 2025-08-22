@@ -1,0 +1,36 @@
+{
+	"options": [
+		{
+			"disableInput": true,
+			"key": "w",
+			"lambda": "set_key",
+			"name": "LEFT",
+			"suffix": "  W"
+		},
+		{
+			"disableInput": true,
+			"key": "a",
+			"lambda": "set_key",
+			"name": "DOWN",
+			"suffix": "  A"
+		},
+		{
+			"disableInput": true,
+			"key": "s",
+			"lambda": "set_key",
+			"name": "UP",
+			"suffix": "  S"
+		},
+		{
+			"disableInput": true,
+			"key": "d",
+			"lambda": "set_key",
+			"name": "RIGHT",
+			"suffix": "  D"
+		},
+		{
+			"name": "BACK",
+			"openScene": "res://states/freeplay/freeplay.tscn"
+		}
+	]
+}

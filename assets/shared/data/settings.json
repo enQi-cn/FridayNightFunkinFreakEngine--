@@ -1,0 +1,57 @@
+{
+	"options": [
+		{
+			"lambda": "settings_change_keyBind",
+			"name": "KEYBIND"
+		},
+		{
+			"connect": [
+				"suffix",
+				"delay"
+			],
+			"lambda": "settings_change_delay",
+			"name": "DELAY",
+			"suffix": "  0s"
+		},
+		{
+			"connect": [
+				"suffix",
+				"note_splashes_enable"
+			],
+			"lambda": "settings_use_noteSplashes",
+			"name": "NOTE SPLASHES",
+			"suffix": "  ENABLE"
+		},
+		{
+			"connect": [
+				"suffix",
+				"scroll_style"
+			],
+			"lambda": "settings_change_scrollStyle",
+			"name": "SCROLLSTYLE",
+			"suffix": "  UP"
+		},
+		{
+			"connect": [
+				"suffix",
+				"hold_style"
+			],
+			"lambda": "settings_change_holdStyle",
+			"name": "HOLDSTYLE",
+			"suffix": "  PSY"
+		},
+		{
+			"lambda": "settings_fullscreen",
+			"name": "FULLSCREEN"
+		},
+		{
+			"lambda": "settings_open_folder",
+			"name": "OPEN SETTING FOLDER"
+		},
+		{
+			"disableInput": false,
+			"name": "BACK",
+			"openScene": "res://states/freeplay/freeplay.tscn"
+		}
+	]
+}

@@ -1,0 +1,39 @@
+[gd_scene load_steps=5 format=3 uid="uid://uof8lhmaodvu"]
+
+[ext_resource type="Texture2D" uid="uid://dlvnkobkp0hlt" path="res://assets/shared/images/stages/stage/stageback.png" id="2_b8b0o"]
+[ext_resource type="Texture2D" uid="uid://cko73ox6213u4" path="res://assets/shared/images/stages/stage/stagefront.png" id="3_qr80u"]
+[ext_resource type="Texture2D" uid="uid://cc1cowtk8dnkk" path="res://assets/shared/images/stages/stage/stagecurtains.png" id="4_vhy8n"]
+[ext_resource type="Script" path="res://modules/funkinRating/funkinRating.gd" id="5_j055x"]
+
+[node name="Stage" type="Node2D"]
+
+[node name="Parallax2D" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.8, 0.8)
+
+[node name="Stageback" type="Sprite2D" parent="Parallax2D"]
+position = Vector2(640, 440)
+texture = ExtResource("2_b8b0o")
+
+[node name="Stagefront" type="Sprite2D" parent="."]
+position = Vector2(640, 808)
+texture = ExtResource("3_qr80u")
+
+[node name="Parallax2D2" type="Parallax2D" parent="."]
+scroll_scale = Vector2(1.2, 1.2)
+scroll_offset = Vector2(0, -200)
+
+[node name="Stagecurtains" type="Sprite2D" parent="Parallax2D2"]
+position = Vector2(640, 440)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("4_vhy8n")
+
+[node name="DAD" type="Node2D" parent="."]
+position = Vector2(368, 304)
+
+[node name="BF" type="Node2D" parent="."]
+position = Vector2(976, 512)
+
+[node name="FunkinRating" type="Node2D" parent="."]
+position = Vector2(640, 200)
+scale = Vector2(0.75, 0.75)
+script = ExtResource("5_j055x")

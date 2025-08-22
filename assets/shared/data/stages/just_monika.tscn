@@ -1,0 +1,81 @@
+[gd_scene load_steps=15 format=3 uid="uid://brf1xsvyeupyg"]
+
+[ext_resource type="Texture2D" uid="uid://dic1m5xsrjgtk" path="res://assets/shared/images/stages/justmonika/clubroom.png" id="1_2fo4r"]
+[ext_resource type="Script" uid="uid://ba2najcvk71qy" path="res://assets/shared/data/stages/just_monika.gd" id="1_a26yn"]
+[ext_resource type="Texture2D" uid="uid://dvdrwac82mdpr" path="res://assets/shared/images/stages/justmonika/deskleft.png" id="2_727q5"]
+[ext_resource type="Texture2D" uid="uid://m7kileiy32iq" path="res://assets/shared/images/stages/justmonika/shadows.png" id="2_a26yn"]
+[ext_resource type="Texture2D" uid="uid://b08i68c13y63f" path="res://assets/shared/images/stages/justmonika/deskleft2.png" id="2_x74rn"]
+[ext_resource type="Texture2D" uid="uid://71rg4nq0hggd" path="res://assets/shared/images/stages/justmonika/desksright.png" id="3_g00bi"]
+[ext_resource type="Texture2D" uid="uid://uo23ofcbwixs" path="res://assets/shared/images/stages/justmonika/desksright2.png" id="3_mardh"]
+[ext_resource type="Texture2D" uid="uid://db7sca3i8x2fn" path="res://assets/shared/images/stages/justmonika/chairs.png" id="4_727q5"]
+[ext_resource type="Texture2D" uid="uid://c488xypun3l82" path="res://assets/shared/images/stages/justmonika/chairs2.png" id="4_mardh"]
+[ext_resource type="Texture2D" uid="uid://def7dehtoliue" path="res://assets/shared/images/stages/justmonika/clubroom2.png" id="4_wnavq"]
+[ext_resource type="Texture2D" uid="uid://bdgxlpsurc8r5" path="res://assets/shared/images/stages/justmonika/shadows2.png" id="6_wnavq"]
+[ext_resource type="PackedScene" uid="uid://bdo7u2cu4sti6" path="res://assets/data/characters/natsuki.tscn" id="11_t7sae"]
+[ext_resource type="PackedScene" uid="uid://bupejgsymt050" path="res://assets/data/characters/bf.tscn" id="12_sstkq"]
+[ext_resource type="PackedScene" uid="uid://c8vrq1ic4bpak" path="res://assets/data/characters/monika.tscn" id="12_uac60"]
+
+[node name="JustMonika" type="Node2D" node_paths=PackedStringArray("desk_000", "desk_001", "chairs", "bg", "shadows")]
+script = ExtResource("1_a26yn")
+desk_000 = NodePath("Deskleft")
+desk_001 = NodePath("Desksright")
+chairs = NodePath("Parallax2D/Chairs")
+bg = NodePath("Clubroom")
+shadows = NodePath("Shadows")
+desk_000_image = ExtResource("2_x74rn")
+desk_001_image = ExtResource("3_mardh")
+chairs_image = ExtResource("4_mardh")
+bg_image = ExtResource("4_wnavq")
+shadows_image = ExtResource("6_wnavq")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+offset_left = -1023.0
+offset_top = -572.0
+offset_right = 2459.0
+offset_bottom = 1352.0
+color = Color(0, 0, 0, 1)
+
+[node name="Clubroom" type="Sprite2D" parent="."]
+position = Vector2(640, 360)
+texture = ExtResource("1_2fo4r")
+
+[node name="Shadows" type="Sprite2D" parent="."]
+position = Vector2(632, 883)
+texture = ExtResource("2_a26yn")
+
+[node name="Node2D" type="Node2D" parent="."]
+position = Vector2(177, 432)
+
+[node name="Deskleft" type="Sprite2D" parent="."]
+position = Vector2(196, 565)
+texture = ExtResource("2_727q5")
+
+[node name="Desksright" type="Sprite2D" parent="."]
+position = Vector2(1158, 622)
+texture = ExtResource("3_g00bi")
+
+[node name="Dad" type="Node2D" parent="."]
+position = Vector2(-3, 713)
+
+[node name="Natsuki" parent="Dad" instance=ExtResource("11_t7sae")]
+
+[node name="Bf" type="Node2D" parent="."]
+position = Vector2(1174, 767)
+
+[node name="BF" parent="Bf" instance=ExtResource("12_sstkq")]
+
+[node name="Gf" type="Node2D" parent="."]
+position = Vector2(589, 511)
+
+[node name="Monika" parent="Gf" instance=ExtResource("12_uac60")]
+
+[node name="Parallax2D" type="Parallax2D" parent="."]
+scroll_scale = Vector2(1.4, 1.4)
+
+[node name="Chairs" type="Sprite2D" parent="Parallax2D"]
+modulate = Color(1, 1, 1, 0.372549)
+position = Vector2(701, 1011)
+texture = ExtResource("4_727q5")
+
+[node name="Sayuri" type="Sprite2D" parent="."]
+position = Vector2(789, 883)

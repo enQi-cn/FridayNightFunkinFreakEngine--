@@ -1,0 +1,12 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://bpv854khe7tj2"]
+
+[ext_resource type="Texture2D" uid="uid://bbkxa8mtsihfu" path="res://assets/shared/images/ui/textures/TabChecked.png" id="1_x874o"]
+
+[resource]
+texture = ExtResource("1_x874o")
+texture_margin_left = 4.05392
+texture_margin_top = 4.18905
+texture_margin_right = 4.0
+axis_stretch_horizontal = 1
+axis_stretch_vertical = 1
+region_rect = Rect2(0, 0, 175, 18)

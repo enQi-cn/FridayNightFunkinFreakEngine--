@@ -1,0 +1,36 @@
+[gd_resource type="AnimatedTexture" load_steps=11 format=3 uid="uid://d2em306w3jwrl"]
+
+[ext_resource type="Texture2D" uid="uid://clrog5xb16p66" path="res://assets/shared/shaders/old_tv/idle0.png" id="1_7xb8n"]
+[ext_resource type="Texture2D" uid="uid://cfbi2t278tuth" path="res://assets/shared/shaders/old_tv/idle1.png" id="2_ka3y4"]
+[ext_resource type="Texture2D" uid="uid://ggyfpcjph3v3" path="res://assets/shared/shaders/old_tv/idle2.png" id="3_l0p3s"]
+[ext_resource type="Texture2D" uid="uid://cfoob36e006ph" path="res://assets/shared/shaders/old_tv/idle3.png" id="4_a34op"]
+[ext_resource type="Texture2D" uid="uid://i7ppb74504ko" path="res://assets/shared/shaders/old_tv/idle4.png" id="5_qocye"]
+[ext_resource type="Texture2D" uid="uid://b1ooarxnnhwb6" path="res://assets/shared/shaders/old_tv/idle5.png" id="6_8dhg8"]
+[ext_resource type="Texture2D" uid="uid://6f75lplqxkat" path="res://assets/shared/shaders/old_tv/idle6.png" id="7_dl35m"]
+[ext_resource type="Texture2D" uid="uid://6pc5pek0djcy" path="res://assets/shared/shaders/old_tv/idle7.png" id="8_f0x7i"]
+[ext_resource type="Texture2D" uid="uid://rt1071g0g4bk" path="res://assets/shared/shaders/old_tv/idle8.png" id="9_cj4r4"]
+[ext_resource type="Texture2D" uid="uid://dep8226ydxq13" path="res://assets/shared/shaders/old_tv/idle9.png" id="10_0b7dt"]
+
+[resource]
+frames = 10
+speed_scale = 2.0
+frame_0/texture = ExtResource("1_7xb8n")
+frame_0/duration = 0.1
+frame_1/texture = ExtResource("2_ka3y4")
+frame_1/duration = 0.1
+frame_2/texture = ExtResource("3_l0p3s")
+frame_2/duration = 0.1
+frame_3/texture = ExtResource("4_a34op")
+frame_3/duration = 0.1
+frame_4/texture = ExtResource("5_qocye")
+frame_4/duration = 0.1
+frame_5/texture = ExtResource("6_8dhg8")
+frame_5/duration = 0.1
+frame_6/texture = ExtResource("7_dl35m")
+frame_6/duration = 0.1
+frame_7/texture = ExtResource("8_f0x7i")
+frame_7/duration = 0.1
+frame_8/texture = ExtResource("9_cj4r4")
+frame_8/duration = 0.1
+frame_9/texture = ExtResource("10_0b7dt")
+frame_9/duration = 0.1

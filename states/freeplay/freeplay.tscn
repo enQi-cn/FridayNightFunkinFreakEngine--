@@ -1,0 +1,12 @@
+[gd_scene load_steps=3 format=3 uid="uid://bwpehhaxk4l3s"]
+
+[ext_resource type="Script" uid="uid://cc2bo6krhq2nb" path="res://states/freeplay/freeplay.gd" id="1_2gbsn"]
+[ext_resource type="PackedScene" uid="uid://rqwaywkftyrh" path="res://modules/funkinMenu/funkinMenu.tscn" id="2_vi3ac"]
+
+[node name="FreePlay" type="Node2D"]
+script = ExtResource("1_2gbsn")
+metadata/_edit_vertical_guides_ = [658.0]
+metadata/_edit_horizontal_guides_ = [325.0]
+
+[node name="Settings" parent="." instance=ExtResource("2_vi3ac")]
+font_size = 80

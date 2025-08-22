@@ -1,0 +1,397 @@
+[gd_scene load_steps=62 format=3 uid="uid://bdo7u2cu4sti6"]
+
+[ext_resource type="Texture2D" uid="uid://coyqpyme3k3p1" path="res://assets/images/characters/natsuki/natsuki idle0.png" id="1_dvagf"]
+[ext_resource type="Script" uid="uid://cyay5cuit46nh" path="res://modules/funkinSprite/funkinSprite.gd" id="1_quq88"]
+[ext_resource type="Texture2D" uid="uid://6o0yjns338vu" path="res://assets/images/characters/natsuki/natsuki idle1.png" id="2_6giys"]
+[ext_resource type="Texture2D" uid="uid://c20pbpxkiodij" path="res://assets/images/characters/natsuki/natsuki idle2.png" id="3_job6a"]
+[ext_resource type="Texture2D" uid="uid://brc15odxf5sw6" path="res://assets/images/characters/natsuki/natsuki idle3.png" id="4_8elg6"]
+[ext_resource type="Texture2D" uid="uid://cnd5jc66sqktl" path="res://assets/images/characters/natsuki/natsuki idle4.png" id="5_plt6q"]
+[ext_resource type="Texture2D" uid="uid://stbmbnhpbhhp" path="res://assets/images/characters/natsuki/natsuki idle5.png" id="6_ftdfq"]
+[ext_resource type="Texture2D" uid="uid://bgvn5vq55w0ap" path="res://assets/images/characters/natsuki/natsuki idle6.png" id="7_a1p7b"]
+[ext_resource type="Texture2D" uid="uid://bd3fl3pmnwya0" path="res://assets/images/characters/natsuki/natsuki idle7.png" id="8_xromx"]
+[ext_resource type="Texture2D" uid="uid://b6tymaf3eu46q" path="res://assets/images/characters/natsuki/natsuki up16.png" id="9_g6l1c"]
+[ext_resource type="Texture2D" uid="uid://8d7yxilncm6u" path="res://assets/images/characters/natsuki/natsuki up17.png" id="10_pi3ld"]
+[ext_resource type="Texture2D" uid="uid://dfpg0es1323vh" path="res://assets/images/characters/natsuki/natsuki up18.png" id="11_brkav"]
+[ext_resource type="Texture2D" uid="uid://c4lf73tf1443l" path="res://assets/images/characters/natsuki/natsuki up19.png" id="12_j4x6k"]
+[ext_resource type="Texture2D" uid="uid://blb3f0jw44l7h" path="res://assets/images/characters/natsuki/natsuki down12.png" id="13_t14tf"]
+[ext_resource type="Texture2D" uid="uid://cgeccsq75a1l3" path="res://assets/images/characters/natsuki/natsuki down13.png" id="14_sk84r"]
+[ext_resource type="Texture2D" uid="uid://dhx1rlpwsgtfp" path="res://assets/images/characters/natsuki/natsuki down14.png" id="15_efrta"]
+[ext_resource type="Texture2D" uid="uid://d1kd2m8e01ejp" path="res://assets/images/characters/natsuki/natsuki down15.png" id="16_pghlq"]
+[ext_resource type="Texture2D" uid="uid://cbqhd7wli0mxg" path="res://assets/images/characters/natsuki/natsuki left8.png" id="17_mk86r"]
+[ext_resource type="Texture2D" uid="uid://bmyk1eg8jeclt" path="res://assets/images/characters/natsuki/natsuki left9.png" id="18_5d6es"]
+[ext_resource type="Texture2D" uid="uid://bjgtje5i4guye" path="res://assets/images/characters/natsuki/natsuki left10.png" id="19_chhq5"]
+[ext_resource type="Texture2D" uid="uid://5u4xw2jlpgw2" path="res://assets/images/characters/natsuki/natsuki left11.png" id="20_3204j"]
+[ext_resource type="Texture2D" uid="uid://c2fvhdv276t5v" path="res://assets/images/characters/natsuki/natsuki right20.png" id="21_4p0k0"]
+[ext_resource type="Texture2D" uid="uid://b04l6as0vx17f" path="res://assets/images/characters/natsuki/natsuki right21.png" id="22_tpr7r"]
+[ext_resource type="Texture2D" uid="uid://c0kvusro3cyyx" path="res://assets/images/characters/natsuki/natsuki right22.png" id="23_iygg0"]
+[ext_resource type="Texture2D" uid="uid://cedgcupytuv5v" path="res://assets/images/characters/natsuki/natsuki right23.png" id="24_qci4x"]
+[ext_resource type="Texture2D" uid="uid://vdqm4h6indw2" path="res://assets/images/characters/natsuki/a_natspooki idle0.png" id="25_gu5q7"]
+[ext_resource type="Texture2D" uid="uid://cinlmflwgir7f" path="res://assets/images/characters/natsuki/a_natspooki idle1.png" id="26_quq88"]
+[ext_resource type="Texture2D" uid="uid://drnci2dg0ruan" path="res://assets/images/characters/natsuki/a_natspooki idle2.png" id="27_olpx6"]
+[ext_resource type="Texture2D" uid="uid://drwaxrdu43gbl" path="res://assets/images/characters/natsuki/a_natspooki idle3.png" id="28_cw11v"]
+[ext_resource type="Texture2D" uid="uid://ljh5fh030bxm" path="res://assets/images/characters/natsuki/a_natspooki idle4.png" id="29_11e8e"]
+[ext_resource type="Texture2D" uid="uid://dk1ueswfn5xab" path="res://assets/images/characters/natsuki/a_natspooki idle5.png" id="30_ayui8"]
+[ext_resource type="Texture2D" uid="uid://6h5upcn0sr7q" path="res://assets/images/characters/natsuki/a_natspooki idle6.png" id="31_0uj11"]
+[ext_resource type="Texture2D" uid="uid://dr4poor6077n2" path="res://assets/images/characters/natsuki/a_natspooki idle7.png" id="32_kp6fc"]
+[ext_resource type="Texture2D" uid="uid://c7dxi43h1j4ks" path="res://assets/images/characters/natsuki/a_natspooki left8.png" id="33_iclcb"]
+[ext_resource type="Texture2D" uid="uid://b4hyobxsrrip6" path="res://assets/images/characters/natsuki/a_natspooki left9.png" id="34_sj2h2"]
+[ext_resource type="Texture2D" uid="uid://vqje8rn4f288" path="res://assets/images/characters/natsuki/a_natspooki left10.png" id="35_c2nk7"]
+[ext_resource type="Texture2D" uid="uid://ceuu2my4w1uvv" path="res://assets/images/characters/natsuki/a_natspooki left11.png" id="36_5n1u5"]
+[ext_resource type="Texture2D" uid="uid://cotvxg1s2wxwg" path="res://assets/images/characters/natsuki/a_natspooki right20.png" id="37_fai8i"]
+[ext_resource type="Texture2D" uid="uid://ocqb24d421x8" path="res://assets/images/characters/natsuki/a_natspooki right21.png" id="38_mdrbl"]
+[ext_resource type="Texture2D" uid="uid://eykxhpqh7wai" path="res://assets/images/characters/natsuki/a_natspooki right22.png" id="39_pq1lx"]
+[ext_resource type="Texture2D" uid="uid://bsoy5btg5a5c5" path="res://assets/images/characters/natsuki/a_natspooki right23.png" id="40_bdcue"]
+[ext_resource type="Texture2D" uid="uid://dffvhctfts2pb" path="res://assets/images/characters/natsuki/a_natspooki down12.png" id="41_t1xpm"]
+[ext_resource type="Texture2D" uid="uid://b28wfb6u4dpo1" path="res://assets/images/characters/natsuki/a_natspooki down13.png" id="42_nxa0h"]
+[ext_resource type="Texture2D" uid="uid://c1wgdjellrpqc" path="res://assets/images/characters/natsuki/a_natspooki down14.png" id="43_2wpef"]
+[ext_resource type="Texture2D" uid="uid://gchewh2fbddf" path="res://assets/images/characters/natsuki/a_natspooki down15.png" id="44_p5byc"]
+[ext_resource type="Texture2D" uid="uid://dqaf1rbi1adl6" path="res://assets/images/characters/natsuki/a_natspooki up16.png" id="45_1q2un"]
+[ext_resource type="Texture2D" uid="uid://0o3fw4ovtpcb" path="res://assets/images/characters/natsuki/a_natspooki up17.png" id="46_s0ta2"]
+[ext_resource type="Texture2D" uid="uid://dmxbfqllkstao" path="res://assets/images/characters/natsuki/a_natspooki up18.png" id="47_e5wa8"]
+[ext_resource type="Texture2D" uid="uid://cjgx1xwqdurat" path="res://assets/images/characters/natsuki/a_natspooki up19.png" id="48_k2j4f"]
+
+[sub_resource type="Animation" id="Animation_quq88"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [ExtResource("1_dvagf")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_cw11v"]
+resource_name = "down"
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("13_t14tf"), ExtResource("14_sk84r"), ExtResource("15_efrta"), ExtResource("16_pghlq")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [Vector2(56, 36.5), Vector2(61, 34), Vector2(57.5, 34)]
+}
+
+[sub_resource type="Animation" id="Animation_0b6bn"]
+resource_name = "down_aly"
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("41_t1xpm"), ExtResource("42_nxa0h"), ExtResource("43_2wpef"), ExtResource("44_p5byc")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [Vector2(141, 87.5), Vector2(140, 86.5), Vector2(140.5, 86.5)]
+}
+
+[sub_resource type="Animation" id="Animation_gu5q7"]
+resource_name = "idle"
+length = 0.666675
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25, 0.333333, 0.416667, 0.5, 0.583333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("1_dvagf"), ExtResource("2_6giys"), ExtResource("3_job6a"), ExtResource("4_8elg6"), ExtResource("5_plt6q"), ExtResource("6_ftdfq"), ExtResource("7_a1p7b"), ExtResource("8_xromx")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25, 0.333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(0, 0), Vector2(6, 0), Vector2(13.5, -3), Vector2(1.5, -6.5), Vector2(-0.5, -7)]
+}
+
+[sub_resource type="Animation" id="Animation_cdsvb"]
+resource_name = "idle_alt"
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25, 0.333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(53, 15.5), Vector2(58, 18), Vector2(57.5, 17), Vector2(53, 15.5), Vector2(52, 15)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25, 0.333333, 0.416667, 0.5, 0.583333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("25_gu5q7"), ExtResource("26_quq88"), ExtResource("27_olpx6"), ExtResource("28_cw11v"), ExtResource("29_11e8e"), ExtResource("30_ayui8"), ExtResource("31_0uj11"), ExtResource("32_kp6fc")]
+}
+
+[sub_resource type="Animation" id="Animation_11e8e"]
+resource_name = "left"
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("17_mk86r"), ExtResource("18_5d6es"), ExtResource("19_chhq5"), ExtResource("20_3204j")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [Vector2(-5, -2), Vector2(2.5, -3.5)]
+}
+
+[sub_resource type="Animation" id="Animation_el547"]
+resource_name = "left_alt"
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("33_iclcb"), ExtResource("34_sj2h2"), ExtResource("35_c2nk7"), ExtResource("36_5n1u5")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [Vector2(17.5, -28.5), Vector2(0, -11), Vector2(0, -14.5)]
+}
+
+[sub_resource type="Animation" id="Animation_ayui8"]
+resource_name = "right"
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:offset")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [Vector2(53, 0), Vector2(49, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:texture")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("21_4p0k0"), ExtResource("22_tpr7r"), ExtResource("23_iygg0"), ExtResource("24_qci4x")]
+}
+
+[sub_resource type="Animation" id="Animation_dven3"]
+resource_name = "right_alt"
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("37_fai8i"), ExtResource("38_mdrbl"), ExtResource("39_pq1lx"), ExtResource("40_bdcue")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [Vector2(127, 13.5), Vector2(117, 15.5), Vector2(120, 15.5), Vector2(104, 15.5)]
+}
+
+[sub_resource type="Animation" id="Animation_olpx6"]
+resource_name = "up"
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("9_g6l1c"), ExtResource("10_pi3ld"), ExtResource("11_brkav"), ExtResource("12_j4x6k")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [Vector2(16, -18.5), Vector2(16, -16), Vector2(14, -16)]
+}
+
+[sub_resource type="Animation" id="Animation_qo0ln"]
+resource_name = "up_alt"
+step = 0.0833333
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:texture")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667, 0.25),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 1,
+"values": [ExtResource("45_1q2un"), ExtResource("46_s0ta2"), ExtResource("47_e5wa8"), ExtResource("48_k2j4f")]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("Sprite2D:offset")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.0833333, 0.166667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [Vector2(43, -17.5), Vector2(41, -13), Vector2(38, -13)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_0uj11"]
+_data = {
+&"RESET": SubResource("Animation_quq88"),
+&"down": SubResource("Animation_cw11v"),
+&"down_alt": SubResource("Animation_0b6bn"),
+&"idle": SubResource("Animation_gu5q7"),
+&"idle_alt": SubResource("Animation_cdsvb"),
+&"left": SubResource("Animation_11e8e"),
+&"left_alt": SubResource("Animation_el547"),
+&"right": SubResource("Animation_ayui8"),
+&"right_alt": SubResource("Animation_dven3"),
+&"up": SubResource("Animation_olpx6"),
+&"up_alt": SubResource("Animation_qo0ln")
+}
+
+[node name="Natsuki" type="Node2D" node_paths=PackedStringArray("ANIM_PLAYER")]
+script = ExtResource("1_quq88")
+CAM_OFFSET = Vector2(300, -175)
+CAM_SMOOTH_OFFSET = true
+CAM_SMOOTH_OFFSET_L = 30.0
+ANIM_PLAYER = NodePath("AnimationPlayer")
+metadata/_edit_vertical_guides_ = [-69.0, -53.0]
+metadata/_edit_horizontal_guides_ = [309.0]
+
+[node name="NatsukiIdle0" type="Sprite2D" parent="."]
+visible = false
+modulate = Color(1, 0, 0, 0.490196)
+texture = ExtResource("1_dvagf")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_dvagf")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_0uj11")
+}
+autoplay = "idle"

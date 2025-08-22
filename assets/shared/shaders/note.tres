@@ -1,0 +1,14 @@
+[gd_resource type="ShaderMaterial" load_steps=2 format=3 uid="uid://cyb3qlglx10rk"]
+
+[sub_resource type="Shader" id="Shader_akh7h"]
+code = "shader_type canvas_item;
+uniform sampler2D SCREEN_TEXTURE : hint_screen_texture; 
+
+void fragment() {
+	COLOR.rgb = 1.0 - textureLod(SCREEN_TEXTURE, SCREEN_UV, 0.0).rgb;
+	COLOR.a = texture(TEXTURE , UV).a;
+}"
+metadata/_edit_res_path = "res://assets/shared/shaders/note.gdshader"
+
+[resource]
+shader = SubResource("Shader_akh7h")

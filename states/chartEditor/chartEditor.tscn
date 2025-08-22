@@ -1,0 +1,133 @@
+[gd_scene load_steps=10 format=3 uid="uid://rutdrahtrbp5"]
+
+[ext_resource type="Script" uid="uid://dhr0vka47fw1v" path="res://states/chartEditor/chartEditor.gd" id="1_tx7o0"]
+[ext_resource type="Texture2D" uid="uid://dtt366ec6lagm" path="res://assets/shared/images/menu/menuDesat.png" id="1_vph5q"]
+[ext_resource type="Script" uid="uid://hljb7fwsn4of" path="res://states/chartEditor/chartEditorGrid.gd" id="2_pnuca"]
+[ext_resource type="FontFile" uid="uid://bjqp7qsr6ts7j" path="res://assets/font/Bit Cell.ttf" id="2_tw83t"]
+[ext_resource type="Texture2D" uid="uid://cc5kjb6oxs5qg" path="res://assets/images/icons/icon-dad.png" id="2_uabt0"]
+[ext_resource type="Texture2D" uid="uid://b4bpni78cb2hv" path="res://assets/images/icons/icon-bf.png" id="3_dkxws"]
+[ext_resource type="Texture2D" uid="uid://0f0tv8qea788" path="res://assets/images/icons/icon-face.png" id="4_aijt2"]
+[ext_resource type="Texture2D" uid="uid://bc4skemb8sgvq" path="res://assets/images/icons/icon-gf.png" id="4_jv6f5"]
+[ext_resource type="Theme" uid="uid://bgftmxqwtam4a" path="res://assets/shared/images/ui/Haxe.tres" id="8_nykcn"]
+
+[node name="ChartEditor" type="Control" node_paths=PackedStringArray("save", "chart_grid")]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("8_nykcn")
+script = ExtResource("1_tx7o0")
+save = NodePath("Save")
+chart_grid = NodePath("EditorGrid")
+metadata/_edit_vertical_guides_ = [256.0]
+metadata/_edit_horizontal_guides_ = [360.0]
+
+[node name="MenuDesat" type="Sprite2D" parent="."]
+modulate = Color(0.06, 0.06, 0.06, 1)
+texture_filter = 4
+position = Vector2(640, 360)
+texture = ExtResource("1_vph5q")
+
+[node name="EditorGrid" type="Node2D" parent="." node_paths=PackedStringArray("inst_player", "voices_player", "special_key_lineEdit", "event_tracks_lineEdit", "is_hit_section", "is_gf_section", "tracks_range", "debug_label")]
+position = Vector2(256, 360)
+script = ExtResource("2_pnuca")
+dad_icon = ExtResource("2_uabt0")
+bf_icon = ExtResource("3_dkxws")
+gf_icon = ExtResource("4_jv6f5")
+null_icon = ExtResource("4_aijt2")
+inst_player = NodePath("../Inst")
+voices_player = NodePath("../Voices")
+special_key_lineEdit = NodePath("../SpecialKey")
+event_tracks_lineEdit = NodePath("../EventTracks")
+is_hit_section = NodePath("../MustHitSection")
+is_gf_section = NodePath("../GfSection")
+tracks_range = NodePath("../Tracks")
+debug_label = NodePath("../DebugLabel")
+editing_song = "candy"
+font = ExtResource("2_tw83t")
+
+[node name="ColorRect" type="ColorRect" parent="EditorGrid"]
+offset_right = 2048.0
+offset_bottom = 4.0
+
+[node name="Inst" type="AudioStreamPlayer" parent="."]
+
+[node name="Voices" type="AudioStreamPlayer" parent="."]
+
+[node name="GfSection" type="CheckButton" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 472.0
+offset_right = 127.0
+offset_bottom = 504.0
+focus_mode = 0
+text = "GfSection"
+
+[node name="MustHitSection" type="CheckButton" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 512.0
+offset_right = 127.0
+offset_bottom = 544.0
+focus_mode = 0
+text = "MustHitSection"
+
+[node name="EventTracks" type="LineEdit" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 552.0
+offset_right = 128.0
+offset_bottom = 584.0
+theme = ExtResource("8_nykcn")
+placeholder_text = "event tracks(1,2,3,4)"
+
+[node name="Tracks" type="SpinBox" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 592.0
+offset_right = 128.0
+offset_bottom = 624.0
+theme = ExtResource("8_nykcn")
+min_value = 2.0
+max_value = 33.0
+value = 8.0
+prefix = "Tracks:"
+
+[node name="SpecialKey" type="LineEdit" parent="."]
+layout_mode = 0
+offset_left = 16.0
+offset_top = 632.0
+offset_right = 88.0
+offset_bottom = 664.0
+theme = ExtResource("8_nykcn")
+text = "0"
+placeholder_text = "special key"
+
+[node name="Save" type="Button" parent="."]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 672.0
+offset_right = 88.0
+offset_bottom = 704.0
+focus_mode = 0
+theme = ExtResource("8_nykcn")
+text = "Save"
+
+[node name="DebugLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -64.0
+offset_right = -20.0
+offset_bottom = 28.0
+grow_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("2_tw83t")
+theme_override_font_sizes/font_size = 32
+text = "Test"
+horizontal_alignment = 2

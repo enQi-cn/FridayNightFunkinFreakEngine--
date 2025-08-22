@@ -1,0 +1,68 @@
+[gd_scene load_steps=4 format=3 uid="uid://bl0lrpk7prsli"]
+
+[ext_resource type="Texture2D" uid="uid://1l0vgwy2h83f" path="res://assets/shared/images/notes/sprites/Strum_Sprites.png" id="1_fpak4"]
+[ext_resource type="Script" uid="uid://dbjnn00ynw7qs" path="res://modules/funkinNote/funkinNote.gd" id="2_yf3x2"]
+[ext_resource type="AnimationLibrary" uid="uid://dshgwcpf21i0y" path="res://assets/shared/images/notes/Notes.res" id="3_me2bs"]
+
+[node name="Note" type="Sprite2D" node_paths=PackedStringArray("sick_range", "good_range", "bad_range")]
+process_mode = 1
+self_modulate = Color(1, 1, 1, 0.74902)
+texture = ExtResource("1_fpak4")
+hframes = 6
+vframes = 4
+script = ExtResource("2_yf3x2")
+sick_range = NodePath("CanvasGroup/Sick")
+good_range = NodePath("CanvasGroup/Good")
+bad_range = NodePath("CanvasGroup/Bad")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"Notes": ExtResource("3_me2bs")
+}
+
+[node name="CanvasGroup" type="CanvasGroup" parent="."]
+modulate = Color(1, 1, 1, 0.4)
+show_behind_parent = true
+scale = Vector2(0.8, 1)
+
+[node name="Bad" type="ColorRect" parent="CanvasGroup"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = -111.0
+offset_right = 80.0
+offset_bottom = 111.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(1, 0, 0, 1)
+
+[node name="Good" type="ColorRect" parent="CanvasGroup"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = -86.5
+offset_right = 80.0
+offset_bottom = 86.5
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0333333, 1, 0, 1)
+
+[node name="Sick" type="ColorRect" parent="CanvasGroup"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -80.0
+offset_top = -61.0
+offset_right = 80.0
+offset_bottom = 61.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0.6, 1, 1)

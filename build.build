@@ -1,0 +1,14 @@
+{
+	"disabled_build_options": {
+		"disable_3d": true,
+		"disable_3d_physics": true,
+		"disable_navigation": true,
+		"module_text_server_fb_enabled": true,
+		"openxr": false,
+		"vulkan": false
+	},
+	"disabled_classes": [
+		"Node3D"
+	],
+	"type": "build_profile"
+}

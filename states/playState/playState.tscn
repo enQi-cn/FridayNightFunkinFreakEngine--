@@ -1,0 +1,330 @@
+[gd_scene load_steps=17 format=3 uid="uid://dobnlbid60u5f"]
+
+[ext_resource type="Script" uid="uid://bbf3oqmvlhdlb" path="res://states/playState/playState.gd" id="1_8e0bb"]
+[ext_resource type="PackedScene" uid="uid://bl0lrpk7prsli" path="res://modules/funkinNote/funkinNote.tscn" id="2_u02pp"]
+[ext_resource type="Material" uid="uid://brglsakr433fy" path="res://assets/shared/shaders/glitch_effect.tres" id="2_vqhqr"]
+[ext_resource type="Texture2D" uid="uid://dondiqnkbauri" path="res://assets/shared/images/bars/healthBar.png" id="3_yxfcf"]
+[ext_resource type="Texture2D" uid="uid://0f0tv8qea788" path="res://assets/images/icons/icon-face.png" id="6_aibvx"]
+[ext_resource type="PackedScene" uid="uid://rqwaywkftyrh" path="res://modules/funkinMenu/funkinMenu.tscn" id="6_fxbh7"]
+[ext_resource type="FontFile" uid="uid://celd5lpqosbjv" path="res://assets/font/VCR_OSD_MONO.ttf" id="6_gbt51"]
+[ext_resource type="Texture2D" uid="uid://cxjwh8p4wpacx" path="res://assets/shared/images/bars/timeBar.png" id="8_pyx4n"]
+[ext_resource type="Texture2D" uid="uid://bodrdcefqil5t" path="res://assets/shared/images/ready.png" id="9_jl7b2"]
+[ext_resource type="Texture2D" uid="uid://cvy1gujurj3vw" path="res://assets/shared/images/ready_pressed.png" id="10_avmbe"]
+[ext_resource type="Texture2D" uid="uid://bt7ld1f1aguhh" path="res://assets/shared/images/ready_hover.png" id="11_dqcmp"]
+[ext_resource type="SpriteFrames" uid="uid://dmf7vv2u3uiil" path="res://assets/shared/images/notes/Note_splashes.res" id="11_s6fgs"]
+[ext_resource type="AudioStream" uid="uid://dprdh8xhimtpu" path="res://assets/sounds/intro1.ogg" id="12_cnp1o"]
+[ext_resource type="AudioStream" uid="uid://cp3urh65u2kb3" path="res://assets/sounds/intro2.ogg" id="13_74bg3"]
+[ext_resource type="AudioStream" uid="uid://kljoolemmgw1" path="res://assets/sounds/intro3.ogg" id="14_qac7h"]
+[ext_resource type="AudioStream" uid="uid://b8vt6ms2b5piu" path="res://assets/sounds/introGo.ogg" id="15_2vmse"]
+
+[node name="MainScene" type="Node2D" node_paths=PackedStringArray("cam", "bf_icon", "dad_icon", "ui_start", "timer", "timer_progress_bar", "prepare_timer", "setting", "note_tracks")]
+script = ExtResource("1_8e0bb")
+cam = NodePath("MainCamera")
+bf_icon = NodePath("Hub/Content2D/HealthBar/BfIcon")
+dad_icon = NodePath("Hub/Content2D/HealthBar/DadIcon")
+ui_start = NodePath("Hub/ContentUi/Start")
+timer = NodePath("Hub/ContentUi/Timer")
+timer_progress_bar = NodePath("Hub/ContentUi/Timer/ProgressBar")
+prepare_timer = NodePath("PrepareTimer")
+setting = NodePath("Hub/Settings")
+note_tracks = [NodePath("Hub/Content2D/Note1"), NodePath("Hub/Content2D/Note2"), NodePath("Hub/Content2D/Note3"), NodePath("Hub/Content2D/Note4"), NodePath("Hub/Content2D/Note5"), NodePath("Hub/Content2D/Note6"), NodePath("Hub/Content2D/Note7"), NodePath("Hub/Content2D/Note8")]
+
+[node name="MainCamera" type="Camera2D" parent="."]
+position = Vector2(640, 360)
+
+[node name="Hub" type="CanvasLayer" parent="."]
+layer = 98
+
+[node name="Content2D" type="Node2D" parent="Hub"]
+material = ExtResource("2_vqhqr")
+
+[node name="Note1" parent="Hub/Content2D" instance=ExtResource("2_u02pp")]
+process_thread_group = 1
+process_thread_group_order = 0
+process_thread_messages = 0
+self_modulate = Color(1, 1, 1, 0.74902)
+position = Vector2(144, 104)
+scale = Vector2(0.71, 0.71)
+player = &"dad"
+tap_anim = &"left"
+
+[node name="Note2" parent="Hub/Content2D" instance=ExtResource("2_u02pp")]
+process_thread_group = 1
+process_thread_group_order = 0
+process_thread_messages = 0
+self_modulate = Color(1, 1, 1, 0.75)
+position = Vector2(256, 104)
+scale = Vector2(0.71, 0.71)
+frame = 6
+track = 1
+player = &"dad"
+tap_anim = &"down"
+skin = &"down"
+
+[node name="Note3" parent="Hub/Content2D" instance=ExtResource("2_u02pp")]
+process_thread_group = 1
+process_thread_group_order = 0
+process_thread_messages = 0
+self_modulate = Color(1, 1, 1, 0.74902)
+position = Vector2(368, 104)
+scale = Vector2(0.71, 0.71)
+frame = 12
+track = 2
+player = &"dad"
+tap_anim = &"up"
+skin = &"up"
+
+[node name="Note4" parent="Hub/Content2D" instance=ExtResource("2_u02pp")]
+process_thread_group = 1
+process_thread_group_order = 0
+process_thread_messages = 0
+self_modulate = Color(1, 1, 1, 0.74902)
+position = Vector2(480, 104)
+scale = Vector2(0.71, 0.71)
+frame = 18
+track = 3
+player = &"dad"
+tap_anim = &"right"
+skin = &"right"
+
+[node name="Note5" parent="Hub/Content2D" instance=ExtResource("2_u02pp")]
+process_thread_group = 1
+process_thread_group_order = 0
+process_thread_messages = 0
+self_modulate = Color(1, 1, 1, 0.74902)
+position = Vector2(784, 104)
+scale = Vector2(0.71, 0.71)
+bot_note = false
+track = 4
+tap_key = &"key_left"
+tap_anim = &"left"
+
+[node name="Note6" parent="Hub/Content2D" instance=ExtResource("2_u02pp")]
+process_thread_group = 1
+process_thread_group_order = 0
+process_thread_messages = 0
+self_modulate = Color(1, 1, 1, 0.75)
+position = Vector2(896, 104)
+scale = Vector2(0.71, 0.71)
+frame = 6
+bot_note = false
+track = 5
+tap_key = &"key_down"
+tap_anim = &"down"
+skin = &"down"
+
+[node name="Note7" parent="Hub/Content2D" instance=ExtResource("2_u02pp")]
+process_thread_group = 1
+process_thread_group_order = 0
+process_thread_messages = 0
+self_modulate = Color(1, 1, 1, 0.74902)
+position = Vector2(1008, 104)
+scale = Vector2(0.71, 0.71)
+frame = 12
+bot_note = false
+track = 6
+tap_key = &"key_up"
+tap_anim = &"up"
+skin = &"up"
+
+[node name="Note8" parent="Hub/Content2D" instance=ExtResource("2_u02pp")]
+process_thread_group = 1
+process_thread_group_order = 0
+process_thread_messages = 0
+self_modulate = Color(1, 1, 1, 0.74902)
+position = Vector2(1120, 104)
+scale = Vector2(0.71, 0.71)
+frame = 18
+bot_note = false
+track = 7
+tap_key = &"key_right"
+tap_anim = &"right"
+skin = &"right"
+
+[node name="Splashes5" type="AnimatedSprite2D" parent="Hub/Content2D"]
+position = Vector2(784, 96)
+sprite_frames = ExtResource("11_s6fgs")
+animation = &"left_0"
+frame = 5
+
+[node name="Splashes6" type="AnimatedSprite2D" parent="Hub/Content2D"]
+position = Vector2(896, 96)
+sprite_frames = ExtResource("11_s6fgs")
+animation = &"down_0"
+frame = 5
+
+[node name="Splashes7" type="AnimatedSprite2D" parent="Hub/Content2D"]
+position = Vector2(1009, 96)
+sprite_frames = ExtResource("11_s6fgs")
+animation = &"up_0"
+frame = 5
+
+[node name="Splashes8" type="AnimatedSprite2D" parent="Hub/Content2D"]
+position = Vector2(1121, 96)
+sprite_frames = ExtResource("11_s6fgs")
+animation = &"down_0"
+frame = 5
+
+[node name="HealthBar" type="TextureProgressBar" parent="Hub/Content2D"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = 340.0
+offset_top = 640.0
+offset_right = 941.0
+offset_bottom = 660.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(300.5, 9.5)
+step = 0.01
+value = 50.0
+fill_mode = 1
+nine_patch_stretch = true
+stretch_margin_left = 6
+stretch_margin_top = 6
+stretch_margin_right = 6
+stretch_margin_bottom = 6
+texture_under = ExtResource("3_yxfcf")
+texture_progress = ExtResource("3_yxfcf")
+
+[node name="DadIcon" type="Sprite2D" parent="Hub/Content2D/HealthBar"]
+position = Vector2(301.5, 0)
+texture = ExtResource("6_aibvx")
+offset = Vector2(-55, 5)
+region_enabled = true
+region_rect = Rect2(0, 0, 150, 150)
+
+[node name="BfIcon" type="Sprite2D" parent="Hub/Content2D/HealthBar"]
+position = Vector2(301.5, 0)
+texture = ExtResource("6_aibvx")
+offset = Vector2(55, 5)
+flip_h = true
+region_enabled = true
+region_rect = Rect2(0, 0, 150, 150)
+
+[node name="Info" type="Label" parent="Hub/Content2D"]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_top = 680.0
+offset_right = 1280.0
+offset_bottom = 712.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(640, 16)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.188235)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_outline_size = 10
+theme_override_fonts/font = ExtResource("6_gbt51")
+theme_override_font_sizes/font_size = 20
+text = "Misses: 0 | Combo: 0 | Score: 0 | Accuracy: 0%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ContentUi" type="Control" parent="Hub"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(640, 360)
+
+[node name="Timer" type="Label" parent="Hub/ContentUi"]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -131.0
+offset_right = 132.0
+offset_bottom = 26.0
+grow_horizontal = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_fonts/font = ExtResource("6_gbt51")
+theme_override_font_sizes/font_size = 18
+text = "00:00"
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="ProgressBar" type="TextureProgressBar" parent="Hub/ContentUi/Timer"]
+z_index = -1
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -320.0
+offset_top = 7.0
+offset_right = 320.0
+offset_bottom = 30.0
+grow_horizontal = 2
+step = 0.1
+texture_under = ExtResource("8_pyx4n")
+texture_progress = ExtResource("8_pyx4n")
+tint_under = Color(0, 0, 0, 0.25098)
+
+[node name="Start" type="TextureButton" parent="Hub/ContentUi"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -264.0
+offset_top = -127.0
+offset_right = 264.0
+offset_bottom = 127.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(264, 127)
+texture_normal = ExtResource("9_jl7b2")
+texture_pressed = ExtResource("10_avmbe")
+texture_hover = ExtResource("11_dqcmp")
+texture_focused = ExtResource("10_avmbe")
+ignore_texture_size = true
+stretch_mode = 0
+
+[node name="Black" type="ColorRect" parent="Hub/ContentUi"]
+visible = false
+z_index = -2
+layout_mode = 0
+offset_right = 1280.0
+offset_bottom = 128.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Black1" type="ColorRect" parent="Hub/ContentUi"]
+visible = false
+z_index = -2
+layout_mode = 0
+offset_top = 576.0
+offset_right = 1280.0
+offset_bottom = 720.0
+mouse_filter = 2
+color = Color(0, 0, 0, 1)
+
+[node name="Settings" parent="Hub" instance=ExtResource("6_fxbh7")]
+show_background = false
+pause_game = true
+font_size = 80
+
+[node name="Timer" type="Timer" parent="."]
+
+[node name="PrepareTimer" type="Timer" parent="."]
+
+[node name="Intro1" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("12_cnp1o")
+
+[node name="Intro2" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("13_74bg3")
+
+[node name="Intro3" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("14_qac7h")
+
+[node name="Intro4" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("15_2vmse")

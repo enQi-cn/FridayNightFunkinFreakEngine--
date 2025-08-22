@@ -1,0 +1,72 @@
+[gd_scene load_steps=6 format=3 uid="uid://bk86buwyxs1b5"]
+
+[ext_resource type="Script" path="res://assets/shared/data/stages/hall_candy.gd" id="1_e6cey"]
+[ext_resource type="Texture2D" uid="uid://hh4pl6koojae" path="res://assets/shared/images/stages/hall/BG.png" id="1_meemm"]
+[ext_resource type="Texture2D" uid="uid://bi3c8stilasu5" path="res://assets/shared/images/stages/hall/shadow.png" id="2_whcrm"]
+[ext_resource type="Texture2D" uid="uid://bfthela270q6" path="res://assets/shared/images/stages/hall/spotlight2.png" id="4_7rr5s"]
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_gfhrm"]
+
+[node name="hall" type="Node2D"]
+script = ExtResource("1_e6cey")
+
+[node name="Bg" type="Sprite2D" parent="."]
+position = Vector2(600, 352)
+texture = ExtResource("1_meemm")
+
+[node name="GFPOS" type="Node2D" parent="."]
+visible = false
+position = Vector2(136, 374)
+scale = Vector2(0.95, 0.95)
+
+[node name="Shadow" type="Sprite2D" parent="GFPOS"]
+position = Vector2(-29.4737, 305.263)
+scale = Vector2(1.05263, 1.05263)
+texture = ExtResource("2_whcrm")
+
+[node name="GF1POS" type="Node2D" parent="."]
+visible = false
+position = Vector2(356, 395)
+scale = Vector2(0.95, 0.95)
+
+[node name="Shadow" type="Sprite2D" parent="GF1POS"]
+position = Vector2(-33.6842, 283.158)
+scale = Vector2(1.05263, 1.05263)
+texture = ExtResource("2_whcrm")
+
+[node name="Spotlight2" type="Sprite2D" parent="."]
+material = SubResource("CanvasItemMaterial_gfhrm")
+position = Vector2(856, 360)
+texture = ExtResource("4_7rr5s")
+
+[node name="DADPOS" type="Node2D" parent="."]
+position = Vector2(620, 420)
+scale = Vector2(0.95, 0.95)
+
+[node name="Shadow" type="Sprite2D" parent="DADPOS"]
+visible = false
+position = Vector2(12.6316, 290.526)
+scale = Vector2(1.05263, 1.05263)
+texture = ExtResource("2_whcrm")
+
+[node name="BFPOS" type="Node2D" parent="."]
+visible = false
+position = Vector2(1024, 410)
+scale = Vector2(0.95, 0.95)
+
+[node name="Shadow" type="Sprite2D" parent="BFPOS"]
+position = Vector2(-8.42102, 301.053)
+scale = Vector2(1.05263, 1.05263)
+texture = ExtResource("2_whcrm")
+
+[node name="Marker2D" type="Marker2D" parent="."]
+position = Vector2(616, 320)
+
+[node name="Marker2D2" type="Marker2D" parent="."]
+position = Vector2(616, 256)
+
+[node name="Marker2D3" type="Marker2D" parent="."]
+position = Vector2(616, 384)
+
+[node name="Marker2D4" type="Marker2D" parent="."]
+position = Vector2(544, 320)

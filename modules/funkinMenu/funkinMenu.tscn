@@ -1,0 +1,65 @@
+[gd_scene load_steps=6 format=3 uid="uid://rqwaywkftyrh"]
+
+[ext_resource type="Script" path="res://modules/funkinMenu/funkinMenu.gd" id="1_583mg"]
+[ext_resource type="FontFile" uid="uid://celd5lpqosbjv" path="res://assets/font/VCR_OSD_MONO.ttf" id="2_2j6wd"]
+[ext_resource type="AudioStream" uid="uid://cp1aneuwx63ux" path="res://assets/sounds/scrollMenu.ogg" id="2_tdihi"]
+[ext_resource type="Texture2D" uid="uid://crnvnm57egkdv" path="res://assets/shared/images/menu/menuBG.png" id="2_yc6c4"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8uahq"]
+bg_color = Color(0, 0, 0, 0.25098)
+corner_radius_bottom_left = 20
+expand_margin_left = 8.0
+
+[node name="Settings" type="Node2D"]
+process_mode = 3
+position = Vector2(90, 342)
+script = ExtResource("1_583mg")
+font_size = null
+
+[node name="Ui" type="Control" parent="."]
+show_behind_parent = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -90.0
+offset_top = -342.0
+offset_right = 1190.0
+offset_bottom = 378.0
+
+[node name="BG" type="ColorRect" parent="Ui"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.25098)
+
+[node name="Label" type="Label" parent="Ui"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -300.0
+offset_bottom = 200.0
+grow_horizontal = 0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_2j6wd")
+theme_override_font_sizes/font_size = 28
+theme_override_styles/normal = SubResource("StyleBoxFlat_8uahq")
+text = "There's something
+wrong here because
+this content
+should not be
+shown here"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Click" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("2_tdihi")
+
+[node name="Background" type="Sprite2D" parent="."]
+show_behind_parent = true
+position = Vector2(-90, -342)
+texture = ExtResource("2_yc6c4")
+centered = false

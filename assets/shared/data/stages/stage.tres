@@ -1,0 +1,23 @@
+[gd_resource type="Resource" script_class="FunkinStage" load_steps=6 format=3 uid="uid://bojymfsp18fpf"]
+
+[ext_resource type="Script" uid="uid://q0htfrm03wx4" path="res://modules/funkinStage/funkinStage.gd" id="1_fwsd1"]
+[ext_resource type="Script" uid="uid://b6kpi6khdg2x6" path="res://modules/funkinStage/funkinStageCharacter.gd" id="1_sef6x"]
+[ext_resource type="PackedScene" uid="uid://uof8lhmaodvu" path="res://assets/shared/data/stages/stage.tscn" id="3_tyry1"]
+
+[sub_resource type="Resource" id="Resource_thu2i"]
+script = ExtResource("1_sef6x")
+root_node = NodePath("DAD")
+location = "dad"
+
+[sub_resource type="Resource" id="Resource_vxlk4"]
+script = ExtResource("1_sef6x")
+root_node = NodePath("BF")
+location = "bf"
+
+[resource]
+script = ExtResource("1_fwsd1")
+stage = ExtResource("3_tyry1")
+character_list = Array[ExtResource("1_sef6x")]([SubResource("Resource_thu2i"), SubResource("Resource_vxlk4")])
+cameraLerpSpeed = 0.08
+cameraZoom = 1.0
+hubRatingInstance = false

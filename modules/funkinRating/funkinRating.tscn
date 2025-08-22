@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bs8xyi0irppwg"]
+
+[ext_resource type="Script" uid="uid://b8wrugieus8gn" path="res://modules/funkinRating/funkinRating.gd" id="1_li4px"]
+
+[node name="Rating" type="Node2D"]
+script = ExtResource("1_li4px")

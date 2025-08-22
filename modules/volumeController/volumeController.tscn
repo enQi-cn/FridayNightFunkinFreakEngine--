@@ -1,0 +1,72 @@
+[gd_scene load_steps=4 format=3 uid="uid://c6hhpgiyilosk"]
+
+[ext_resource type="Script" path="res://modules/volumeController/volumeController.gd" id="1_i8y5g"]
+[ext_resource type="Texture2D" uid="uid://drp2aal8mghqm" path="res://assets/shared/images/bars/volume.png" id="1_l4f5i"]
+[ext_resource type="FontFile" uid="uid://bjqp7qsr6ts7j" path="res://assets/font/Bit Cell.ttf" id="3_8toot"]
+
+[node name="volume_controller" type="CanvasLayer"]
+process_mode = 3
+layer = 100
+script = ExtResource("1_i8y5g")
+metadata/_edit_vertical_guides_ = [640.0, 564.0]
+metadata/_edit_horizontal_guides_ = [58.0, 30.0, 14.0]
+
+[node name="Label" type="Label" parent="."]
+offset_right = 49.0
+offset_bottom = 26.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 16
+text = "Fps:60"
+
+[node name="VolumeControl" type="Control" parent="."]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_bottom = -662.0
+grow_horizontal = 2
+grow_vertical = 2
+pivot_offset = Vector2(640, 0)
+size_flags_horizontal = 0
+
+[node name="ColorRect" type="ColorRect" parent="VolumeControl"]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -76.0
+offset_right = 77.0
+offset_bottom = 58.0
+grow_horizontal = 2
+pivot_offset = Vector2(76, 0)
+color = Color(0, 0, 0, 0.501961)
+
+[node name="VolumeProgress" type="TextureProgressBar" parent="VolumeControl"]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -58.0
+offset_top = 7.0
+offset_right = 58.0
+offset_bottom = 47.0
+grow_horizontal = 2
+texture_under = ExtResource("1_l4f5i")
+texture_progress = ExtResource("1_l4f5i")
+texture_progress_offset = Vector2(-0.083, 0)
+tint_under = Color(0.498039, 0.498039, 0.498039, 1)
+
+[node name="Label" type="Label" parent="VolumeControl"]
+layout_mode = 0
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -49.5
+offset_top = 23.0
+offset_right = 49.5
+offset_bottom = 62.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_8toot")
+theme_override_font_sizes/font_size = 40
+text = "VOLUME"
+horizontal_alignment = 1
+clip_text = true
